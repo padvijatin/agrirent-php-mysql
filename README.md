@@ -3,12 +3,12 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PHP](https://img.shields.io/badge/PHP-5.6+-blue.svg)](https://www.php.net/)
 
-## 🚜 Overview
+## Overview
 AgriRent is a full-stack PHP/MySQL web application designed for farmers and agricultural businesses to easily rent modern farming equipment. From tractors and harvesters to sensors and irrigation systems, discover, search, and book equipment affordably.
 
 **Live Demo:** [Deployed Site](https://your-deployed-url.com) (host locally or deploy)
 
-## ✨ Features
+##  Features
 - **Equipment Catalog**: Browse 100+ farming tools with images, descriptions, daily prices.
 - **Live Search**: Real-time AJAX search without page reload.
 - **User Authentication**: Register, login, book equipment.
@@ -17,12 +17,12 @@ AgriRent is a full-stack PHP/MySQL web application designed for farmers and agri
 - **Responsive Design**: Mobile-friendly with Bootstrap & custom CSS.
 - **Secure DB**: MySQL backend for equipment & bookings.
 
-## 📋 Tech Stack
+## Tech Stack
 - **Backend**: PHP 7+, MySQL 5.7+
 - **Frontend**: HTML5, CSS3, Bootstrap 5, vanilla JS (AJAX search)
 - **Database**: Single `agrirent` DB with `equipment` & `bookings` tables.
 
-## 🛠️ Local Setup (XAMPP/WAMP/MAMP)
+## Local Setup (XAMPP/WAMP/MAMP)
 1. **Prerequisites**:
    - PHP 7+ with MySQL extension.
    - Apache server (XAMPP recommended).
@@ -87,12 +87,12 @@ Agrirent/
 
 *(Add screenshots by placing in /screenshots/ and updating links)*
 
-## 🔧 Deployment
+## Deployment
 - Shared Hosting/cPanel: Upload files, import DB.
 - Heroku/Vercel: Use ClearDB MySQL addon.
 - Dockerize: See `docker-compose.yml` (future).
 
-## 🤝 Contributing
+## Contributing
 1. Fork repo.
 2. Create feature branch `feat/your-feature`.
 3. PR to `main`.
@@ -100,7 +100,7 @@ Agrirent/
 ## 📄 License
 MIT License - free to use/modify.
 
-## 🙏 Credits
+##  Credits
 Built with ❤️ for farmers. Stars & forks appreciated!
 
 **Questions?** Open an issue.
