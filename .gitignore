@@ -1,0 +1,9 @@
+# .gitignore for Agrirent PHP project
+*.log
+.DS_Store
+Thumbs.db
+.env
+vendor/
+node_modules/
+*.sql  # Exclude DB dumps unless specified
+
